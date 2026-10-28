@@ -1,0 +1,70 @@
+{
+  "currency": "PHP",
+  "volume_discounts": [
+    {
+      "min_qty": 10,
+      "percent": 10
+    },
+    {
+      "min_qty": 50,
+      "percent": 15
+    }
+  ],
+  "minimum_order_value": 5000,
+  "shipping": {
+    "zone_fees": {
+      "Metro Manila": 1500,
+      "Luzon": 2200,
+      "Visayas": 2800,
+      "Mindanao": 3500
+    },
+    "free_shipping_over": 150000,
+    "city_to_zone": {
+      "manila": "Metro Manila",
+      "quezon city": "Metro Manila",
+      "makati": "Metro Manila",
+      "taguig": "Metro Manila",
+      "pasig": "Metro Manila",
+      "mandaluyong": "Metro Manila",
+      "pasay": "Metro Manila",
+      "caloocan": "Metro Manila",
+      "paranaque": "Metro Manila",
+      "muntinlupa": "Metro Manila",
+      "baguio": "Luzon",
+      "angeles": "Luzon",
+      "clark": "Luzon",
+      "batangas": "Luzon",
+      "laguna": "Luzon",
+      "cavite": "Luzon",
+      "bulacan": "Luzon",
+      "pampanga": "Luzon",
+      "rizal": "Luzon",
+      "legazpi": "Luzon",
+      "cebu": "Visayas",
+      "cebu city": "Visayas",
+      "iloilo": "Visayas",
+      "bacolod": "Visayas",
+      "tacloban": "Visayas",
+      "dumaguete": "Visayas",
+      "davao": "Mindanao",
+      "cagayan de oro": "Mindanao",
+      "general santos": "Mindanao",
+      "zamboanga": "Mindanao",
+      "butuan": "Mindanao"
+    }
+  },
+  "unit_multipliers": {
+    "pc": 1,
+    "pcs": 1,
+    "piece": 1,
+    "pieces": 1,
+    "unit": 1,
+    "units": 1,
+    "set": 1,
+    "sets": 1,
+    "pair": 2,
+    "pairs": 2,
+    "dozen": 12,
+    "doz": 12
+  }
+}

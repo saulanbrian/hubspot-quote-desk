@@ -1,0 +1,190 @@
+[
+  {
+    "id": "T01",
+    "text": "black mesh office chairs",
+    "expected_skus": [
+      "CH-101"
+    ],
+    "should_flag": false,
+    "notes": "plain request, exact match"
+  },
+  {
+    "id": "T02",
+    "text": "standing desk 140cm oak",
+    "expected_skus": [
+      "DK-103"
+    ],
+    "should_flag": false,
+    "notes": "size and color given"
+  },
+  {
+    "id": "T03",
+    "text": "white office table 160",
+    "expected_skus": [
+      "DK-115"
+    ],
+    "should_flag": false,
+    "notes": "alias plus bare size number"
+  },
+  {
+    "id": "T04",
+    "text": "L shape desk walnut",
+    "expected_skus": [
+      "DK-117",
+      "DK-119"
+    ],
+    "should_flag": true,
+    "notes": "two sizes possible, should flag"
+  },
+  {
+    "id": "T05",
+    "text": "guest chairs stackable blue",
+    "expected_skus": [
+      "CH-115"
+    ],
+    "should_flag": false,
+    "notes": "alias match"
+  },
+  {
+    "id": "T06",
+    "text": "filing cabinet 3 drawer gray",
+    "expected_skus": [
+      "ST-103"
+    ],
+    "should_flag": false,
+    "notes": "size words with a space"
+  },
+  {
+    "id": "T07",
+    "text": "mesh chair w/ headrest gray",
+    "expected_skus": [
+      "CH-107"
+    ],
+    "should_flag": false,
+    "notes": "abbreviation"
+  },
+  {
+    "id": "T08",
+    "text": "boss chair brown",
+    "expected_skus": [
+      "CH-111"
+    ],
+    "should_flag": false,
+    "notes": "alias only"
+  },
+  {
+    "id": "T09",
+    "text": "conference table for 8",
+    "expected_skus": [
+      "TB-102"
+    ],
+    "should_flag": false,
+    "notes": "seat count implies size"
+  },
+  {
+    "id": "T10",
+    "text": "monitor arm dual",
+    "expected_skus": [
+      "AC-102"
+    ],
+    "should_flag": false,
+    "notes": "must not pick the single arm"
+  },
+  {
+    "id": "T11",
+    "text": "whiteboard 180x90",
+    "expected_skus": [
+      "AC-109"
+    ],
+    "should_flag": false,
+    "notes": "must not pick the 120x90 or the stand"
+  },
+  {
+    "id": "T12",
+    "text": "aparador na gray",
+    "expected_skus": [
+      "ST-107"
+    ],
+    "should_flag": false,
+    "notes": "Taglish alias"
+  },
+  {
+    "id": "T13",
+    "text": "sit stand desk",
+    "expected_skus": [
+      "DK-101",
+      "DK-102",
+      "DK-103",
+      "DK-104",
+      "DK-105",
+      "DK-106"
+    ],
+    "should_flag": true,
+    "notes": "size and color missing, should flag"
+  },
+  {
+    "id": "T14",
+    "text": "ergnomic chair black",
+    "expected_skus": [
+      "CH-101"
+    ],
+    "should_flag": false,
+    "notes": "typo"
+  },
+  {
+    "id": "T15",
+    "text": "desk lamp",
+    "expected_skus": [
+      "AC-105",
+      "AC-106"
+    ],
+    "should_flag": true,
+    "notes": "color missing, should flag"
+  },
+  {
+    "id": "T16",
+    "text": "waiting area sofa 3 seater gray",
+    "expected_skus": [
+      "SF-104"
+    ],
+    "should_flag": false,
+    "notes": "multi-word attributes"
+  },
+  {
+    "id": "T17",
+    "text": "locker for staff",
+    "expected_skus": [
+      "ST-109",
+      "ST-110"
+    ],
+    "should_flag": true,
+    "notes": "color missing, should flag"
+  },
+  {
+    "id": "T18",
+    "text": "leather executive chair black",
+    "expected_skus": [
+      "CH-110"
+    ],
+    "should_flag": false,
+    "notes": "words in a different order"
+  },
+  {
+    "id": "T19",
+    "text": "10 pcs chair mat",
+    "expected_skus": [
+      "AC-112"
+    ],
+    "should_flag": false,
+    "notes": "quantity words in the line"
+  },
+  {
+    "id": "T20",
+    "text": "table lamp white",
+    "expected_skus": [
+      "AC-106"
+    ],
+    "should_flag": false,
+    "notes": "alias match"
+  }
+]

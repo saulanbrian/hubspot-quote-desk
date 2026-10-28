@@ -1,2 +1,4 @@
 .zed
 .venv
+.agents
+skills-lock.json

@@ -1,0 +1,1717 @@
+[
+  {
+    "sku": "CH-101",
+    "name": "ErgoMesh Chair Black",
+    "family": "ErgoMesh Chair",
+    "category": "Chairs",
+    "color": "Black",
+    "material": "mesh",
+    "size": null,
+    "unit": "pc",
+    "price": 3200,
+    "aliases": [
+      "ergonomic chair",
+      "mesh chair",
+      "office chair",
+      "swivel chair"
+    ],
+    "search_text": "ergomesh chair black chairs black mesh ergonomic chair mesh chair office chair swivel chair"
+  },
+  {
+    "sku": "CH-102",
+    "name": "ErgoMesh Chair Gray",
+    "family": "ErgoMesh Chair",
+    "category": "Chairs",
+    "color": "Gray",
+    "material": "mesh",
+    "size": null,
+    "unit": "pc",
+    "price": 3200,
+    "aliases": [
+      "ergonomic chair",
+      "mesh chair",
+      "office chair",
+      "swivel chair"
+    ],
+    "search_text": "ergomesh chair gray chairs gray mesh ergonomic chair mesh chair office chair swivel chair"
+  },
+  {
+    "sku": "CH-103",
+    "name": "ErgoMesh Chair White",
+    "family": "ErgoMesh Chair",
+    "category": "Chairs",
+    "color": "White",
+    "material": "mesh",
+    "size": null,
+    "unit": "pc",
+    "price": 3300,
+    "aliases": [
+      "ergonomic chair",
+      "mesh chair",
+      "office chair",
+      "swivel chair"
+    ],
+    "search_text": "ergomesh chair white chairs white mesh ergonomic chair mesh chair office chair swivel chair"
+  },
+  {
+    "sku": "CH-104",
+    "name": "ErgoMesh Chair Armless Black",
+    "family": "ErgoMesh Chair Armless",
+    "category": "Chairs",
+    "color": "Black",
+    "material": "mesh",
+    "size": null,
+    "unit": "pc",
+    "price": 2800,
+    "aliases": [
+      "armless chair",
+      "mesh chair without arms"
+    ],
+    "search_text": "ergomesh chair armless black chairs black mesh armless chair mesh chair without arms"
+  },
+  {
+    "sku": "CH-105",
+    "name": "ErgoMesh Chair Armless Gray",
+    "family": "ErgoMesh Chair Armless",
+    "category": "Chairs",
+    "color": "Gray",
+    "material": "mesh",
+    "size": null,
+    "unit": "pc",
+    "price": 2800,
+    "aliases": [
+      "armless chair",
+      "mesh chair without arms"
+    ],
+    "search_text": "ergomesh chair armless gray chairs gray mesh armless chair mesh chair without arms"
+  },
+  {
+    "sku": "CH-106",
+    "name": "ErgoMesh Chair with Headrest Black",
+    "family": "ErgoMesh Chair with Headrest",
+    "category": "Chairs",
+    "color": "Black",
+    "material": "mesh",
+    "size": null,
+    "unit": "pc",
+    "price": 4200,
+    "aliases": [
+      "mesh chair with headrest",
+      "high back mesh chair",
+      "headrest chair"
+    ],
+    "search_text": "ergomesh chair with headrest black chairs black mesh mesh chair with headrest high back mesh chair headrest chair"
+  },
+  {
+    "sku": "CH-107",
+    "name": "ErgoMesh Chair with Headrest Gray",
+    "family": "ErgoMesh Chair with Headrest",
+    "category": "Chairs",
+    "color": "Gray",
+    "material": "mesh",
+    "size": null,
+    "unit": "pc",
+    "price": 4200,
+    "aliases": [
+      "mesh chair with headrest",
+      "high back mesh chair",
+      "headrest chair"
+    ],
+    "search_text": "ergomesh chair with headrest gray chairs gray mesh mesh chair with headrest high back mesh chair headrest chair"
+  },
+  {
+    "sku": "CH-108",
+    "name": "Lumbar Pro Chair Black",
+    "family": "Lumbar Pro Chair",
+    "category": "Chairs",
+    "color": "Black",
+    "material": "mesh",
+    "size": null,
+    "unit": "pc",
+    "price": 5200,
+    "aliases": [
+      "lumbar support chair",
+      "premium ergonomic chair"
+    ],
+    "search_text": "lumbar pro chair black chairs black mesh lumbar support chair premium ergonomic chair"
+  },
+  {
+    "sku": "CH-109",
+    "name": "Lumbar Pro Chair Gray",
+    "family": "Lumbar Pro Chair",
+    "category": "Chairs",
+    "color": "Gray",
+    "material": "mesh",
+    "size": null,
+    "unit": "pc",
+    "price": 5200,
+    "aliases": [
+      "lumbar support chair",
+      "premium ergonomic chair"
+    ],
+    "search_text": "lumbar pro chair gray chairs gray mesh lumbar support chair premium ergonomic chair"
+  },
+  {
+    "sku": "CH-110",
+    "name": "Executive Leather Chair Black",
+    "family": "Executive Leather Chair",
+    "category": "Chairs",
+    "color": "Black",
+    "material": "PU leather",
+    "size": null,
+    "unit": "pc",
+    "price": 6800,
+    "aliases": [
+      "boss chair",
+      "executive chair",
+      "leather chair",
+      "director chair"
+    ],
+    "search_text": "executive leather chair black chairs black pu leather boss chair executive chair leather chair director chair"
+  },
+  {
+    "sku": "CH-111",
+    "name": "Executive Leather Chair Brown",
+    "family": "Executive Leather Chair",
+    "category": "Chairs",
+    "color": "Brown",
+    "material": "PU leather",
+    "size": null,
+    "unit": "pc",
+    "price": 6800,
+    "aliases": [
+      "boss chair",
+      "executive chair",
+      "leather chair",
+      "director chair"
+    ],
+    "search_text": "executive leather chair brown chairs brown pu leather boss chair executive chair leather chair director chair"
+  },
+  {
+    "sku": "CH-112",
+    "name": "Manager Chair Mid-Back Black",
+    "family": "Manager Chair Mid-Back",
+    "category": "Chairs",
+    "color": "Black",
+    "material": "PU leather",
+    "size": null,
+    "unit": "pc",
+    "price": 4900,
+    "aliases": [
+      "manager chair",
+      "supervisor chair"
+    ],
+    "search_text": "manager chair mid-back black chairs black pu leather manager chair supervisor chair"
+  },
+  {
+    "sku": "CH-113",
+    "name": "Manager Chair Mid-Back Brown",
+    "family": "Manager Chair Mid-Back",
+    "category": "Chairs",
+    "color": "Brown",
+    "material": "PU leather",
+    "size": null,
+    "unit": "pc",
+    "price": 4900,
+    "aliases": [
+      "manager chair",
+      "supervisor chair"
+    ],
+    "search_text": "manager chair mid-back brown chairs brown pu leather manager chair supervisor chair"
+  },
+  {
+    "sku": "CH-114",
+    "name": "Visitor Chair Stackable Black",
+    "family": "Visitor Chair Stackable",
+    "category": "Chairs",
+    "color": "Black",
+    "material": "plastic and steel",
+    "size": null,
+    "unit": "pc",
+    "price": 1450,
+    "aliases": [
+      "guest chair",
+      "waiting chair",
+      "stackable chair",
+      "monobloc chair"
+    ],
+    "search_text": "visitor chair stackable black chairs black plastic and steel guest chair waiting chair stackable chair monobloc chair"
+  },
+  {
+    "sku": "CH-115",
+    "name": "Visitor Chair Stackable Blue",
+    "family": "Visitor Chair Stackable",
+    "category": "Chairs",
+    "color": "Blue",
+    "material": "plastic and steel",
+    "size": null,
+    "unit": "pc",
+    "price": 1450,
+    "aliases": [
+      "guest chair",
+      "waiting chair",
+      "stackable chair",
+      "monobloc chair"
+    ],
+    "search_text": "visitor chair stackable blue chairs blue plastic and steel guest chair waiting chair stackable chair monobloc chair"
+  },
+  {
+    "sku": "CH-116",
+    "name": "Visitor Chair Stackable Gray",
+    "family": "Visitor Chair Stackable",
+    "category": "Chairs",
+    "color": "Gray",
+    "material": "plastic and steel",
+    "size": null,
+    "unit": "pc",
+    "price": 1450,
+    "aliases": [
+      "guest chair",
+      "waiting chair",
+      "stackable chair",
+      "monobloc chair"
+    ],
+    "search_text": "visitor chair stackable gray chairs gray plastic and steel guest chair waiting chair stackable chair monobloc chair"
+  },
+  {
+    "sku": "CH-117",
+    "name": "Visitor Chair Cushioned Black",
+    "family": "Visitor Chair Cushioned",
+    "category": "Chairs",
+    "color": "Black",
+    "material": "fabric",
+    "size": null,
+    "unit": "pc",
+    "price": 1900,
+    "aliases": [
+      "cushioned guest chair",
+      "padded visitor chair"
+    ],
+    "search_text": "visitor chair cushioned black chairs black fabric cushioned guest chair padded visitor chair"
+  },
+  {
+    "sku": "CH-118",
+    "name": "Visitor Chair Cushioned Gray",
+    "family": "Visitor Chair Cushioned",
+    "category": "Chairs",
+    "color": "Gray",
+    "material": "fabric",
+    "size": null,
+    "unit": "pc",
+    "price": 1900,
+    "aliases": [
+      "cushioned guest chair",
+      "padded visitor chair"
+    ],
+    "search_text": "visitor chair cushioned gray chairs gray fabric cushioned guest chair padded visitor chair"
+  },
+  {
+    "sku": "CH-119",
+    "name": "Task Chair Fabric Black",
+    "family": "Task Chair Fabric",
+    "category": "Chairs",
+    "color": "Black",
+    "material": "fabric",
+    "size": null,
+    "unit": "pc",
+    "price": 2100,
+    "aliases": [
+      "clerical chair",
+      "secretary chair",
+      "staff chair",
+      "basic office chair"
+    ],
+    "search_text": "task chair fabric black chairs black fabric clerical chair secretary chair staff chair basic office chair"
+  },
+  {
+    "sku": "CH-120",
+    "name": "Task Chair Fabric Blue",
+    "family": "Task Chair Fabric",
+    "category": "Chairs",
+    "color": "Blue",
+    "material": "fabric",
+    "size": null,
+    "unit": "pc",
+    "price": 2100,
+    "aliases": [
+      "clerical chair",
+      "secretary chair",
+      "staff chair",
+      "basic office chair"
+    ],
+    "search_text": "task chair fabric blue chairs blue fabric clerical chair secretary chair staff chair basic office chair"
+  },
+  {
+    "sku": "CH-121",
+    "name": "Task Chair Fabric Gray",
+    "family": "Task Chair Fabric",
+    "category": "Chairs",
+    "color": "Gray",
+    "material": "fabric",
+    "size": null,
+    "unit": "pc",
+    "price": 2100,
+    "aliases": [
+      "clerical chair",
+      "secretary chair",
+      "staff chair",
+      "basic office chair"
+    ],
+    "search_text": "task chair fabric gray chairs gray fabric clerical chair secretary chair staff chair basic office chair"
+  },
+  {
+    "sku": "CH-122",
+    "name": "Drafting Stool Black",
+    "family": "Drafting Stool",
+    "category": "Chairs",
+    "color": "Black",
+    "material": "mesh and steel",
+    "size": null,
+    "unit": "pc",
+    "price": 3100,
+    "aliases": [
+      "tall stool",
+      "high stool",
+      "bar stool",
+      "counter stool"
+    ],
+    "search_text": "drafting stool black chairs black mesh and steel tall stool high stool bar stool counter stool"
+  },
+  {
+    "sku": "CH-123",
+    "name": "Gaming Chair Black and Red",
+    "family": "Gaming Chair",
+    "category": "Chairs",
+    "color": "Black and Red",
+    "material": "PU leather",
+    "size": null,
+    "unit": "pc",
+    "price": 5600,
+    "aliases": [
+      "gamer chair",
+      "racing chair"
+    ],
+    "search_text": "gaming chair black and red chairs black and red pu leather gamer chair racing chair"
+  },
+  {
+    "sku": "CH-124",
+    "name": "Gaming Chair Black and Blue",
+    "family": "Gaming Chair",
+    "category": "Chairs",
+    "color": "Black and Blue",
+    "material": "PU leather",
+    "size": null,
+    "unit": "pc",
+    "price": 5600,
+    "aliases": [
+      "gamer chair",
+      "racing chair"
+    ],
+    "search_text": "gaming chair black and blue chairs black and blue pu leather gamer chair racing chair"
+  },
+  {
+    "sku": "CH-125",
+    "name": "Conference Chair Mesh Black",
+    "family": "Conference Chair Mesh",
+    "category": "Chairs",
+    "color": "Black",
+    "material": "mesh",
+    "size": null,
+    "unit": "pc",
+    "price": 3600,
+    "aliases": [
+      "meeting chair",
+      "boardroom chair"
+    ],
+    "search_text": "conference chair mesh black chairs black mesh meeting chair boardroom chair"
+  },
+  {
+    "sku": "CH-126",
+    "name": "Conference Chair Mesh Gray",
+    "family": "Conference Chair Mesh",
+    "category": "Chairs",
+    "color": "Gray",
+    "material": "mesh",
+    "size": null,
+    "unit": "pc",
+    "price": 3600,
+    "aliases": [
+      "meeting chair",
+      "boardroom chair"
+    ],
+    "search_text": "conference chair mesh gray chairs gray mesh meeting chair boardroom chair"
+  },
+  {
+    "sku": "CH-127",
+    "name": "Conference Chair Fabric Black",
+    "family": "Conference Chair Fabric",
+    "category": "Chairs",
+    "color": "Black",
+    "material": "fabric",
+    "size": null,
+    "unit": "pc",
+    "price": 3300,
+    "aliases": [
+      "upholstered meeting chair"
+    ],
+    "search_text": "conference chair fabric black chairs black fabric upholstered meeting chair"
+  },
+  {
+    "sku": "CH-128",
+    "name": "Conference Chair Fabric Navy",
+    "family": "Conference Chair Fabric",
+    "category": "Chairs",
+    "color": "Navy",
+    "material": "fabric",
+    "size": null,
+    "unit": "pc",
+    "price": 3300,
+    "aliases": [
+      "upholstered meeting chair"
+    ],
+    "search_text": "conference chair fabric navy chairs navy fabric upholstered meeting chair"
+  },
+  {
+    "sku": "CH-129",
+    "name": "Training Chair with Writing Pad Black",
+    "family": "Training Chair with Writing Pad",
+    "category": "Chairs",
+    "color": "Black",
+    "material": "plastic and steel",
+    "size": null,
+    "unit": "pc",
+    "price": 2600,
+    "aliases": [
+      "lecture chair",
+      "school chair",
+      "seminar chair"
+    ],
+    "search_text": "training chair with writing pad black chairs black plastic and steel lecture chair school chair seminar chair"
+  },
+  {
+    "sku": "CH-130",
+    "name": "Training Chair with Writing Pad Blue",
+    "family": "Training Chair with Writing Pad",
+    "category": "Chairs",
+    "color": "Blue",
+    "material": "plastic and steel",
+    "size": null,
+    "unit": "pc",
+    "price": 2600,
+    "aliases": [
+      "lecture chair",
+      "school chair",
+      "seminar chair"
+    ],
+    "search_text": "training chair with writing pad blue chairs blue plastic and steel lecture chair school chair seminar chair"
+  },
+  {
+    "sku": "DK-101",
+    "name": "Electric Standing Desk 120cm Oak",
+    "family": "Electric Standing Desk",
+    "category": "Desks",
+    "color": "Oak",
+    "material": "laminated wood and steel",
+    "size": "120cm",
+    "unit": "pc",
+    "price": 12500,
+    "aliases": [
+      "sit-stand desk",
+      "sit stand desk",
+      "adjustable desk",
+      "height adjustable desk",
+      "standing desk"
+    ],
+    "search_text": "electric standing desk 120cm oak desks oak laminated wood and steel 120cm sit-stand desk sit stand desk adjustable desk height adjustable desk standing desk"
+  },
+  {
+    "sku": "DK-102",
+    "name": "Electric Standing Desk 120cm White",
+    "family": "Electric Standing Desk",
+    "category": "Desks",
+    "color": "White",
+    "material": "laminated wood and steel",
+    "size": "120cm",
+    "unit": "pc",
+    "price": 12500,
+    "aliases": [
+      "sit-stand desk",
+      "sit stand desk",
+      "adjustable desk",
+      "height adjustable desk",
+      "standing desk"
+    ],
+    "search_text": "electric standing desk 120cm white desks white laminated wood and steel 120cm sit-stand desk sit stand desk adjustable desk height adjustable desk standing desk"
+  },
+  {
+    "sku": "DK-103",
+    "name": "Electric Standing Desk 140cm Oak",
+    "family": "Electric Standing Desk",
+    "category": "Desks",
+    "color": "Oak",
+    "material": "laminated wood and steel",
+    "size": "140cm",
+    "unit": "pc",
+    "price": 14500,
+    "aliases": [
+      "sit-stand desk",
+      "sit stand desk",
+      "adjustable desk",
+      "height adjustable desk",
+      "standing desk"
+    ],
+    "search_text": "electric standing desk 140cm oak desks oak laminated wood and steel 140cm sit-stand desk sit stand desk adjustable desk height adjustable desk standing desk"
+  },
+  {
+    "sku": "DK-104",
+    "name": "Electric Standing Desk 140cm White",
+    "family": "Electric Standing Desk",
+    "category": "Desks",
+    "color": "White",
+    "material": "laminated wood and steel",
+    "size": "140cm",
+    "unit": "pc",
+    "price": 14500,
+    "aliases": [
+      "sit-stand desk",
+      "sit stand desk",
+      "adjustable desk",
+      "height adjustable desk",
+      "standing desk"
+    ],
+    "search_text": "electric standing desk 140cm white desks white laminated wood and steel 140cm sit-stand desk sit stand desk adjustable desk height adjustable desk standing desk"
+  },
+  {
+    "sku": "DK-105",
+    "name": "Electric Standing Desk 160cm Oak",
+    "family": "Electric Standing Desk",
+    "category": "Desks",
+    "color": "Oak",
+    "material": "laminated wood and steel",
+    "size": "160cm",
+    "unit": "pc",
+    "price": 16500,
+    "aliases": [
+      "sit-stand desk",
+      "sit stand desk",
+      "adjustable desk",
+      "height adjustable desk",
+      "standing desk"
+    ],
+    "search_text": "electric standing desk 160cm oak desks oak laminated wood and steel 160cm sit-stand desk sit stand desk adjustable desk height adjustable desk standing desk"
+  },
+  {
+    "sku": "DK-106",
+    "name": "Electric Standing Desk 160cm White",
+    "family": "Electric Standing Desk",
+    "category": "Desks",
+    "color": "White",
+    "material": "laminated wood and steel",
+    "size": "160cm",
+    "unit": "pc",
+    "price": 16500,
+    "aliases": [
+      "sit-stand desk",
+      "sit stand desk",
+      "adjustable desk",
+      "height adjustable desk",
+      "standing desk"
+    ],
+    "search_text": "electric standing desk 160cm white desks white laminated wood and steel 160cm sit-stand desk sit stand desk adjustable desk height adjustable desk standing desk"
+  },
+  {
+    "sku": "DK-107",
+    "name": "Manual Standing Desk 120cm Oak",
+    "family": "Manual Standing Desk",
+    "category": "Desks",
+    "color": "Oak",
+    "material": "laminated wood and steel",
+    "size": "120cm",
+    "unit": "pc",
+    "price": 8500,
+    "aliases": [
+      "crank standing desk",
+      "manual adjustable desk"
+    ],
+    "search_text": "manual standing desk 120cm oak desks oak laminated wood and steel 120cm crank standing desk manual adjustable desk"
+  },
+  {
+    "sku": "DK-108",
+    "name": "Manual Standing Desk 140cm Oak",
+    "family": "Manual Standing Desk",
+    "category": "Desks",
+    "color": "Oak",
+    "material": "laminated wood and steel",
+    "size": "140cm",
+    "unit": "pc",
+    "price": 9500,
+    "aliases": [
+      "crank standing desk",
+      "manual adjustable desk"
+    ],
+    "search_text": "manual standing desk 140cm oak desks oak laminated wood and steel 140cm crank standing desk manual adjustable desk"
+  },
+  {
+    "sku": "DK-109",
+    "name": "Standing Desk Converter 80cm Black",
+    "family": "Standing Desk Converter",
+    "category": "Desks",
+    "color": "Black",
+    "material": "steel",
+    "size": "80cm",
+    "unit": "pc",
+    "price": 6800,
+    "aliases": [
+      "desk riser",
+      "sit-stand converter",
+      "desktop riser"
+    ],
+    "search_text": "standing desk converter 80cm black desks black steel 80cm desk riser sit-stand converter desktop riser"
+  },
+  {
+    "sku": "DK-110",
+    "name": "Standing Desk Converter 80cm White",
+    "family": "Standing Desk Converter",
+    "category": "Desks",
+    "color": "White",
+    "material": "steel",
+    "size": "80cm",
+    "unit": "pc",
+    "price": 6800,
+    "aliases": [
+      "desk riser",
+      "sit-stand converter",
+      "desktop riser"
+    ],
+    "search_text": "standing desk converter 80cm white desks white steel 80cm desk riser sit-stand converter desktop riser"
+  },
+  {
+    "sku": "DK-111",
+    "name": "Office Desk Straight 120cm White",
+    "family": "Office Desk Straight",
+    "category": "Desks",
+    "color": "White",
+    "material": "laminated wood",
+    "size": "120cm",
+    "unit": "pc",
+    "price": 4200,
+    "aliases": [
+      "computer table",
+      "office table",
+      "workstation",
+      "work desk"
+    ],
+    "search_text": "office desk straight 120cm white desks white laminated wood 120cm computer table office table workstation work desk"
+  },
+  {
+    "sku": "DK-112",
+    "name": "Office Desk Straight 120cm Walnut",
+    "family": "Office Desk Straight",
+    "category": "Desks",
+    "color": "Walnut",
+    "material": "laminated wood",
+    "size": "120cm",
+    "unit": "pc",
+    "price": 4200,
+    "aliases": [
+      "computer table",
+      "office table",
+      "workstation",
+      "work desk"
+    ],
+    "search_text": "office desk straight 120cm walnut desks walnut laminated wood 120cm computer table office table workstation work desk"
+  },
+  {
+    "sku": "DK-113",
+    "name": "Office Desk Straight 140cm White",
+    "family": "Office Desk Straight",
+    "category": "Desks",
+    "color": "White",
+    "material": "laminated wood",
+    "size": "140cm",
+    "unit": "pc",
+    "price": 4800,
+    "aliases": [
+      "computer table",
+      "office table",
+      "workstation",
+      "work desk"
+    ],
+    "search_text": "office desk straight 140cm white desks white laminated wood 140cm computer table office table workstation work desk"
+  },
+  {
+    "sku": "DK-114",
+    "name": "Office Desk Straight 140cm Walnut",
+    "family": "Office Desk Straight",
+    "category": "Desks",
+    "color": "Walnut",
+    "material": "laminated wood",
+    "size": "140cm",
+    "unit": "pc",
+    "price": 4800,
+    "aliases": [
+      "computer table",
+      "office table",
+      "workstation",
+      "work desk"
+    ],
+    "search_text": "office desk straight 140cm walnut desks walnut laminated wood 140cm computer table office table workstation work desk"
+  },
+  {
+    "sku": "DK-115",
+    "name": "Office Desk Straight 160cm White",
+    "family": "Office Desk Straight",
+    "category": "Desks",
+    "color": "White",
+    "material": "laminated wood",
+    "size": "160cm",
+    "unit": "pc",
+    "price": 5400,
+    "aliases": [
+      "computer table",
+      "office table",
+      "workstation",
+      "work desk"
+    ],
+    "search_text": "office desk straight 160cm white desks white laminated wood 160cm computer table office table workstation work desk"
+  },
+  {
+    "sku": "DK-116",
+    "name": "Office Desk Straight 160cm Walnut",
+    "family": "Office Desk Straight",
+    "category": "Desks",
+    "color": "Walnut",
+    "material": "laminated wood",
+    "size": "160cm",
+    "unit": "pc",
+    "price": 5400,
+    "aliases": [
+      "computer table",
+      "office table",
+      "workstation",
+      "work desk"
+    ],
+    "search_text": "office desk straight 160cm walnut desks walnut laminated wood 160cm computer table office table workstation work desk"
+  },
+  {
+    "sku": "DK-117",
+    "name": "L-Shaped Desk 140cm Walnut",
+    "family": "L-Shaped Desk",
+    "category": "Desks",
+    "color": "Walnut",
+    "material": "laminated wood",
+    "size": "140cm",
+    "unit": "pc",
+    "price": 7800,
+    "aliases": [
+      "corner desk",
+      "L desk",
+      "L shape desk",
+      "l-shape table"
+    ],
+    "search_text": "l-shaped desk 140cm walnut desks walnut laminated wood 140cm corner desk l desk l shape desk l-shape table"
+  },
+  {
+    "sku": "DK-118",
+    "name": "L-Shaped Desk 140cm White",
+    "family": "L-Shaped Desk",
+    "category": "Desks",
+    "color": "White",
+    "material": "laminated wood",
+    "size": "140cm",
+    "unit": "pc",
+    "price": 7800,
+    "aliases": [
+      "corner desk",
+      "L desk",
+      "L shape desk",
+      "l-shape table"
+    ],
+    "search_text": "l-shaped desk 140cm white desks white laminated wood 140cm corner desk l desk l shape desk l-shape table"
+  },
+  {
+    "sku": "DK-119",
+    "name": "L-Shaped Desk 160cm Walnut",
+    "family": "L-Shaped Desk",
+    "category": "Desks",
+    "color": "Walnut",
+    "material": "laminated wood",
+    "size": "160cm",
+    "unit": "pc",
+    "price": 8800,
+    "aliases": [
+      "corner desk",
+      "L desk",
+      "L shape desk",
+      "l-shape table"
+    ],
+    "search_text": "l-shaped desk 160cm walnut desks walnut laminated wood 160cm corner desk l desk l shape desk l-shape table"
+  },
+  {
+    "sku": "DK-120",
+    "name": "L-Shaped Desk 160cm White",
+    "family": "L-Shaped Desk",
+    "category": "Desks",
+    "color": "White",
+    "material": "laminated wood",
+    "size": "160cm",
+    "unit": "pc",
+    "price": 8800,
+    "aliases": [
+      "corner desk",
+      "L desk",
+      "L shape desk",
+      "l-shape table"
+    ],
+    "search_text": "l-shaped desk 160cm white desks white laminated wood 160cm corner desk l desk l shape desk l-shape table"
+  },
+  {
+    "sku": "DK-121",
+    "name": "Executive Desk 160cm Walnut",
+    "family": "Executive Desk",
+    "category": "Desks",
+    "color": "Walnut",
+    "material": "veneer wood",
+    "size": "160cm",
+    "unit": "pc",
+    "price": 18500,
+    "aliases": [
+      "boss table",
+      "manager desk",
+      "director desk"
+    ],
+    "search_text": "executive desk 160cm walnut desks walnut veneer wood 160cm boss table manager desk director desk"
+  },
+  {
+    "sku": "DK-122",
+    "name": "Executive Desk 180cm Walnut",
+    "family": "Executive Desk",
+    "category": "Desks",
+    "color": "Walnut",
+    "material": "veneer wood",
+    "size": "180cm",
+    "unit": "pc",
+    "price": 21500,
+    "aliases": [
+      "boss table",
+      "manager desk",
+      "director desk"
+    ],
+    "search_text": "executive desk 180cm walnut desks walnut veneer wood 180cm boss table manager desk director desk"
+  },
+  {
+    "sku": "DK-123",
+    "name": "Reception Desk Counter 180cm White",
+    "family": "Reception Desk Counter",
+    "category": "Desks",
+    "color": "White",
+    "material": "laminated wood",
+    "size": "180cm",
+    "unit": "pc",
+    "price": 24500,
+    "aliases": [
+      "front desk",
+      "reception counter",
+      "reception table"
+    ],
+    "search_text": "reception desk counter 180cm white desks white laminated wood 180cm front desk reception counter reception table"
+  },
+  {
+    "sku": "DK-124",
+    "name": "Reception Desk Counter 180cm Walnut",
+    "family": "Reception Desk Counter",
+    "category": "Desks",
+    "color": "Walnut",
+    "material": "laminated wood",
+    "size": "180cm",
+    "unit": "pc",
+    "price": 24500,
+    "aliases": [
+      "front desk",
+      "reception counter",
+      "reception table"
+    ],
+    "search_text": "reception desk counter 180cm walnut desks walnut laminated wood 180cm front desk reception counter reception table"
+  },
+  {
+    "sku": "DK-125",
+    "name": "Modular Workstation 2-seater Gray",
+    "family": "Modular Workstation",
+    "category": "Desks",
+    "color": "Gray",
+    "material": "laminated wood and fabric partitions",
+    "size": "2-seater",
+    "unit": "pc",
+    "price": 16800,
+    "aliases": [
+      "cubicle",
+      "partition workstation",
+      "call center desk"
+    ],
+    "search_text": "modular workstation 2-seater gray desks gray laminated wood and fabric partitions 2-seater cubicle partition workstation call center desk"
+  },
+  {
+    "sku": "DK-126",
+    "name": "Modular Workstation 4-seater Gray",
+    "family": "Modular Workstation",
+    "category": "Desks",
+    "color": "Gray",
+    "material": "laminated wood and fabric partitions",
+    "size": "4-seater",
+    "unit": "pc",
+    "price": 31500,
+    "aliases": [
+      "cubicle",
+      "partition workstation",
+      "call center desk"
+    ],
+    "search_text": "modular workstation 4-seater gray desks gray laminated wood and fabric partitions 4-seater cubicle partition workstation call center desk"
+  },
+  {
+    "sku": "TB-101",
+    "name": "Conference Table 6-seater 180cm Walnut",
+    "family": "Conference Table",
+    "category": "Tables",
+    "color": "Walnut",
+    "material": "laminated wood",
+    "size": "6-seater 180cm",
+    "unit": "pc",
+    "price": 15800,
+    "aliases": [
+      "meeting table",
+      "boardroom table",
+      "board table"
+    ],
+    "search_text": "conference table 6-seater 180cm walnut tables walnut laminated wood 6-seater 180cm meeting table boardroom table board table"
+  },
+  {
+    "sku": "TB-102",
+    "name": "Conference Table 8-seater 240cm Walnut",
+    "family": "Conference Table",
+    "category": "Tables",
+    "color": "Walnut",
+    "material": "laminated wood",
+    "size": "8-seater 240cm",
+    "unit": "pc",
+    "price": 21800,
+    "aliases": [
+      "meeting table",
+      "boardroom table",
+      "board table"
+    ],
+    "search_text": "conference table 8-seater 240cm walnut tables walnut laminated wood 8-seater 240cm meeting table boardroom table board table"
+  },
+  {
+    "sku": "TB-103",
+    "name": "Conference Table 10-seater 300cm Walnut",
+    "family": "Conference Table",
+    "category": "Tables",
+    "color": "Walnut",
+    "material": "laminated wood",
+    "size": "10-seater 300cm",
+    "unit": "pc",
+    "price": 28800,
+    "aliases": [
+      "meeting table",
+      "boardroom table",
+      "board table"
+    ],
+    "search_text": "conference table 10-seater 300cm walnut tables walnut laminated wood 10-seater 300cm meeting table boardroom table board table"
+  },
+  {
+    "sku": "TB-104",
+    "name": "Folding Training Table 120cm White",
+    "family": "Folding Training Table",
+    "category": "Tables",
+    "color": "White",
+    "material": "laminated wood and steel",
+    "size": "120cm",
+    "unit": "pc",
+    "price": 3200,
+    "aliases": [
+      "foldable table",
+      "seminar table",
+      "training table"
+    ],
+    "search_text": "folding training table 120cm white tables white laminated wood and steel 120cm foldable table seminar table training table"
+  },
+  {
+    "sku": "TB-105",
+    "name": "Folding Training Table 180cm White",
+    "family": "Folding Training Table",
+    "category": "Tables",
+    "color": "White",
+    "material": "laminated wood and steel",
+    "size": "180cm",
+    "unit": "pc",
+    "price": 3900,
+    "aliases": [
+      "foldable table",
+      "seminar table",
+      "training table"
+    ],
+    "search_text": "folding training table 180cm white tables white laminated wood and steel 180cm foldable table seminar table training table"
+  },
+  {
+    "sku": "TB-106",
+    "name": "Round Meeting Table 90cm White",
+    "family": "Round Meeting Table",
+    "category": "Tables",
+    "color": "White",
+    "material": "laminated wood",
+    "size": "90cm",
+    "unit": "pc",
+    "price": 6200,
+    "aliases": [
+      "discussion table",
+      "small meeting table",
+      "round table"
+    ],
+    "search_text": "round meeting table 90cm white tables white laminated wood 90cm discussion table small meeting table round table"
+  },
+  {
+    "sku": "TB-107",
+    "name": "Round Meeting Table 90cm Oak",
+    "family": "Round Meeting Table",
+    "category": "Tables",
+    "color": "Oak",
+    "material": "laminated wood",
+    "size": "90cm",
+    "unit": "pc",
+    "price": 6200,
+    "aliases": [
+      "discussion table",
+      "small meeting table",
+      "round table"
+    ],
+    "search_text": "round meeting table 90cm oak tables oak laminated wood 90cm discussion table small meeting table round table"
+  },
+  {
+    "sku": "TB-108",
+    "name": "Round Meeting Table 120cm White",
+    "family": "Round Meeting Table",
+    "category": "Tables",
+    "color": "White",
+    "material": "laminated wood",
+    "size": "120cm",
+    "unit": "pc",
+    "price": 8200,
+    "aliases": [
+      "discussion table",
+      "small meeting table",
+      "round table"
+    ],
+    "search_text": "round meeting table 120cm white tables white laminated wood 120cm discussion table small meeting table round table"
+  },
+  {
+    "sku": "TB-109",
+    "name": "Round Meeting Table 120cm Oak",
+    "family": "Round Meeting Table",
+    "category": "Tables",
+    "color": "Oak",
+    "material": "laminated wood",
+    "size": "120cm",
+    "unit": "pc",
+    "price": 8200,
+    "aliases": [
+      "discussion table",
+      "small meeting table",
+      "round table"
+    ],
+    "search_text": "round meeting table 120cm oak tables oak laminated wood 120cm discussion table small meeting table round table"
+  },
+  {
+    "sku": "TB-110",
+    "name": "Reception Coffee Table Black",
+    "family": "Reception Coffee Table",
+    "category": "Tables",
+    "color": "Black",
+    "material": "wood and glass",
+    "size": null,
+    "unit": "pc",
+    "price": 3400,
+    "aliases": [
+      "center table",
+      "lounge table"
+    ],
+    "search_text": "reception coffee table black tables black wood and glass center table lounge table"
+  },
+  {
+    "sku": "TB-111",
+    "name": "Reception Coffee Table Walnut",
+    "family": "Reception Coffee Table",
+    "category": "Tables",
+    "color": "Walnut",
+    "material": "wood and glass",
+    "size": null,
+    "unit": "pc",
+    "price": 3400,
+    "aliases": [
+      "center table",
+      "lounge table"
+    ],
+    "search_text": "reception coffee table walnut tables walnut wood and glass center table lounge table"
+  },
+  {
+    "sku": "ST-101",
+    "name": "Steel Filing Cabinet 2-drawer Gray",
+    "family": "Steel Filing Cabinet",
+    "category": "Storage",
+    "color": "Gray",
+    "material": "steel",
+    "size": "2-drawer",
+    "unit": "pc",
+    "price": 5200,
+    "aliases": [
+      "file cabinet",
+      "document cabinet",
+      "drawer cabinet"
+    ],
+    "search_text": "steel filing cabinet 2-drawer gray storage gray steel 2-drawer file cabinet document cabinet drawer cabinet"
+  },
+  {
+    "sku": "ST-102",
+    "name": "Steel Filing Cabinet 2-drawer Beige",
+    "family": "Steel Filing Cabinet",
+    "category": "Storage",
+    "color": "Beige",
+    "material": "steel",
+    "size": "2-drawer",
+    "unit": "pc",
+    "price": 5200,
+    "aliases": [
+      "file cabinet",
+      "document cabinet",
+      "drawer cabinet"
+    ],
+    "search_text": "steel filing cabinet 2-drawer beige storage beige steel 2-drawer file cabinet document cabinet drawer cabinet"
+  },
+  {
+    "sku": "ST-103",
+    "name": "Steel Filing Cabinet 3-drawer Gray",
+    "family": "Steel Filing Cabinet",
+    "category": "Storage",
+    "color": "Gray",
+    "material": "steel",
+    "size": "3-drawer",
+    "unit": "pc",
+    "price": 6400,
+    "aliases": [
+      "file cabinet",
+      "document cabinet",
+      "drawer cabinet"
+    ],
+    "search_text": "steel filing cabinet 3-drawer gray storage gray steel 3-drawer file cabinet document cabinet drawer cabinet"
+  },
+  {
+    "sku": "ST-104",
+    "name": "Steel Filing Cabinet 3-drawer Beige",
+    "family": "Steel Filing Cabinet",
+    "category": "Storage",
+    "color": "Beige",
+    "material": "steel",
+    "size": "3-drawer",
+    "unit": "pc",
+    "price": 6400,
+    "aliases": [
+      "file cabinet",
+      "document cabinet",
+      "drawer cabinet"
+    ],
+    "search_text": "steel filing cabinet 3-drawer beige storage beige steel 3-drawer file cabinet document cabinet drawer cabinet"
+  },
+  {
+    "sku": "ST-105",
+    "name": "Steel Filing Cabinet 4-drawer Gray",
+    "family": "Steel Filing Cabinet",
+    "category": "Storage",
+    "color": "Gray",
+    "material": "steel",
+    "size": "4-drawer",
+    "unit": "pc",
+    "price": 7600,
+    "aliases": [
+      "file cabinet",
+      "document cabinet",
+      "drawer cabinet"
+    ],
+    "search_text": "steel filing cabinet 4-drawer gray storage gray steel 4-drawer file cabinet document cabinet drawer cabinet"
+  },
+  {
+    "sku": "ST-106",
+    "name": "Steel Filing Cabinet 4-drawer Beige",
+    "family": "Steel Filing Cabinet",
+    "category": "Storage",
+    "color": "Beige",
+    "material": "steel",
+    "size": "4-drawer",
+    "unit": "pc",
+    "price": 7600,
+    "aliases": [
+      "file cabinet",
+      "document cabinet",
+      "drawer cabinet"
+    ],
+    "search_text": "steel filing cabinet 4-drawer beige storage beige steel 4-drawer file cabinet document cabinet drawer cabinet"
+  },
+  {
+    "sku": "ST-107",
+    "name": "Steel Cabinet Swing Door Gray",
+    "family": "Steel Cabinet Swing Door",
+    "category": "Storage",
+    "color": "Gray",
+    "material": "steel",
+    "size": null,
+    "unit": "pc",
+    "price": 8400,
+    "aliases": [
+      "steel cabinet",
+      "storage cabinet",
+      "aparador",
+      "office cabinet"
+    ],
+    "search_text": "steel cabinet swing door gray storage gray steel steel cabinet storage cabinet aparador office cabinet"
+  },
+  {
+    "sku": "ST-108",
+    "name": "Steel Cabinet Swing Door Beige",
+    "family": "Steel Cabinet Swing Door",
+    "category": "Storage",
+    "color": "Beige",
+    "material": "steel",
+    "size": null,
+    "unit": "pc",
+    "price": 8400,
+    "aliases": [
+      "steel cabinet",
+      "storage cabinet",
+      "aparador",
+      "office cabinet"
+    ],
+    "search_text": "steel cabinet swing door beige storage beige steel steel cabinet storage cabinet aparador office cabinet"
+  },
+  {
+    "sku": "ST-109",
+    "name": "Locker 6-Door Gray",
+    "family": "Locker 6-Door",
+    "category": "Storage",
+    "color": "Gray",
+    "material": "steel",
+    "size": null,
+    "unit": "pc",
+    "price": 9800,
+    "aliases": [
+      "employee locker",
+      "staff locker",
+      "locker cabinet"
+    ],
+    "search_text": "locker 6-door gray storage gray steel employee locker staff locker locker cabinet"
+  },
+  {
+    "sku": "ST-110",
+    "name": "Locker 6-Door Blue",
+    "family": "Locker 6-Door",
+    "category": "Storage",
+    "color": "Blue",
+    "material": "steel",
+    "size": null,
+    "unit": "pc",
+    "price": 9800,
+    "aliases": [
+      "employee locker",
+      "staff locker",
+      "locker cabinet"
+    ],
+    "search_text": "locker 6-door blue storage blue steel employee locker staff locker locker cabinet"
+  },
+  {
+    "sku": "ST-111",
+    "name": "Bookshelf 5-Tier Walnut",
+    "family": "Bookshelf 5-Tier",
+    "category": "Storage",
+    "color": "Walnut",
+    "material": "laminated wood",
+    "size": null,
+    "unit": "pc",
+    "price": 4500,
+    "aliases": [
+      "book shelf",
+      "display shelf",
+      "shelf",
+      "bookcase"
+    ],
+    "search_text": "bookshelf 5-tier walnut storage walnut laminated wood book shelf display shelf shelf bookcase"
+  },
+  {
+    "sku": "ST-112",
+    "name": "Bookshelf 5-Tier White",
+    "family": "Bookshelf 5-Tier",
+    "category": "Storage",
+    "color": "White",
+    "material": "laminated wood",
+    "size": null,
+    "unit": "pc",
+    "price": 4500,
+    "aliases": [
+      "book shelf",
+      "display shelf",
+      "shelf",
+      "bookcase"
+    ],
+    "search_text": "bookshelf 5-tier white storage white laminated wood book shelf display shelf shelf bookcase"
+  },
+  {
+    "sku": "ST-113",
+    "name": "Mobile Pedestal 3-Drawer Black",
+    "family": "Mobile Pedestal 3-Drawer",
+    "category": "Storage",
+    "color": "Black",
+    "material": "steel",
+    "size": null,
+    "unit": "pc",
+    "price": 3600,
+    "aliases": [
+      "drawer under desk",
+      "rolling drawer",
+      "mobile drawer",
+      "pedestal"
+    ],
+    "search_text": "mobile pedestal 3-drawer black storage black steel drawer under desk rolling drawer mobile drawer pedestal"
+  },
+  {
+    "sku": "ST-114",
+    "name": "Mobile Pedestal 3-Drawer White",
+    "family": "Mobile Pedestal 3-Drawer",
+    "category": "Storage",
+    "color": "White",
+    "material": "steel",
+    "size": null,
+    "unit": "pc",
+    "price": 3600,
+    "aliases": [
+      "drawer under desk",
+      "rolling drawer",
+      "mobile drawer",
+      "pedestal"
+    ],
+    "search_text": "mobile pedestal 3-drawer white storage white steel drawer under desk rolling drawer mobile drawer pedestal"
+  },
+  {
+    "sku": "SF-101",
+    "name": "Reception Sofa 2-Seater Black",
+    "family": "Reception Sofa 2-Seater",
+    "category": "Seating",
+    "color": "Black",
+    "material": "fabric",
+    "size": null,
+    "unit": "pc",
+    "price": 11500,
+    "aliases": [
+      "waiting sofa",
+      "couch",
+      "loveseat"
+    ],
+    "search_text": "reception sofa 2-seater black seating black fabric waiting sofa couch loveseat"
+  },
+  {
+    "sku": "SF-102",
+    "name": "Reception Sofa 2-Seater Gray",
+    "family": "Reception Sofa 2-Seater",
+    "category": "Seating",
+    "color": "Gray",
+    "material": "fabric",
+    "size": null,
+    "unit": "pc",
+    "price": 11500,
+    "aliases": [
+      "waiting sofa",
+      "couch",
+      "loveseat"
+    ],
+    "search_text": "reception sofa 2-seater gray seating gray fabric waiting sofa couch loveseat"
+  },
+  {
+    "sku": "SF-103",
+    "name": "Reception Sofa 3-Seater Black",
+    "family": "Reception Sofa 3-Seater",
+    "category": "Seating",
+    "color": "Black",
+    "material": "fabric",
+    "size": null,
+    "unit": "pc",
+    "price": 15800,
+    "aliases": [
+      "waiting area sofa",
+      "couch",
+      "lobby sofa"
+    ],
+    "search_text": "reception sofa 3-seater black seating black fabric waiting area sofa couch lobby sofa"
+  },
+  {
+    "sku": "SF-104",
+    "name": "Reception Sofa 3-Seater Gray",
+    "family": "Reception Sofa 3-Seater",
+    "category": "Seating",
+    "color": "Gray",
+    "material": "fabric",
+    "size": null,
+    "unit": "pc",
+    "price": 15800,
+    "aliases": [
+      "waiting area sofa",
+      "couch",
+      "lobby sofa"
+    ],
+    "search_text": "reception sofa 3-seater gray seating gray fabric waiting area sofa couch lobby sofa"
+  },
+  {
+    "sku": "SF-105",
+    "name": "Waiting Bench 3-Seater Black",
+    "family": "Waiting Bench 3-Seater",
+    "category": "Seating",
+    "color": "Black",
+    "material": "steel and PU",
+    "size": null,
+    "unit": "pc",
+    "price": 7800,
+    "aliases": [
+      "waiting area bench",
+      "airport bench",
+      "gang chair"
+    ],
+    "search_text": "waiting bench 3-seater black seating black steel and pu waiting area bench airport bench gang chair"
+  },
+  {
+    "sku": "AC-101",
+    "name": "Monitor Arm Single Black",
+    "family": "Monitor Arm Single",
+    "category": "Accessories",
+    "color": "Black",
+    "material": "steel",
+    "size": null,
+    "unit": "pc",
+    "price": 1800,
+    "aliases": [
+      "monitor stand",
+      "monitor mount",
+      "single monitor arm"
+    ],
+    "search_text": "monitor arm single black accessories black steel monitor stand monitor mount single monitor arm"
+  },
+  {
+    "sku": "AC-102",
+    "name": "Monitor Arm Dual Black",
+    "family": "Monitor Arm Dual",
+    "category": "Accessories",
+    "color": "Black",
+    "material": "steel",
+    "size": null,
+    "unit": "pc",
+    "price": 3200,
+    "aliases": [
+      "dual monitor stand",
+      "double monitor arm",
+      "two monitor mount"
+    ],
+    "search_text": "monitor arm dual black accessories black steel dual monitor stand double monitor arm two monitor mount"
+  },
+  {
+    "sku": "AC-103",
+    "name": "Footrest Black",
+    "family": "Footrest",
+    "category": "Accessories",
+    "color": "Black",
+    "material": "plastic",
+    "size": null,
+    "unit": "pc",
+    "price": 950,
+    "aliases": [
+      "foot rest",
+      "under desk footrest"
+    ],
+    "search_text": "footrest black accessories black plastic foot rest under desk footrest"
+  },
+  {
+    "sku": "AC-104",
+    "name": "Keyboard Tray Clamp-On Black",
+    "family": "Keyboard Tray Clamp-On",
+    "category": "Accessories",
+    "color": "Black",
+    "material": "steel",
+    "size": null,
+    "unit": "pc",
+    "price": 1250,
+    "aliases": [
+      "keyboard drawer",
+      "keyboard shelf"
+    ],
+    "search_text": "keyboard tray clamp-on black accessories black steel keyboard drawer keyboard shelf"
+  },
+  {
+    "sku": "AC-105",
+    "name": "Desk Lamp LED Black",
+    "family": "Desk Lamp LED",
+    "category": "Accessories",
+    "color": "Black",
+    "material": "plastic",
+    "size": null,
+    "unit": "pc",
+    "price": 1100,
+    "aliases": [
+      "table lamp",
+      "LED lamp",
+      "study lamp"
+    ],
+    "search_text": "desk lamp led black accessories black plastic table lamp led lamp study lamp"
+  },
+  {
+    "sku": "AC-106",
+    "name": "Desk Lamp LED White",
+    "family": "Desk Lamp LED",
+    "category": "Accessories",
+    "color": "White",
+    "material": "plastic",
+    "size": null,
+    "unit": "pc",
+    "price": 1100,
+    "aliases": [
+      "table lamp",
+      "LED lamp",
+      "study lamp"
+    ],
+    "search_text": "desk lamp led white accessories white plastic table lamp led lamp study lamp"
+  },
+  {
+    "sku": "AC-107",
+    "name": "Under-Desk Cable Tray Black",
+    "family": "Under-Desk Cable Tray",
+    "category": "Accessories",
+    "color": "Black",
+    "material": "steel",
+    "size": null,
+    "unit": "pc",
+    "price": 650,
+    "aliases": [
+      "cable management",
+      "wire tray",
+      "cable organizer"
+    ],
+    "search_text": "under-desk cable tray black accessories black steel cable management wire tray cable organizer"
+  },
+  {
+    "sku": "AC-108",
+    "name": "Whiteboard 120x90 White",
+    "family": "Whiteboard",
+    "category": "Accessories",
+    "color": "White",
+    "material": "aluminum frame",
+    "size": "120x90",
+    "unit": "pc",
+    "price": 3300,
+    "aliases": [
+      "white board",
+      "writing board"
+    ],
+    "search_text": "whiteboard 120x90 white accessories white aluminum frame 120x90 white board writing board"
+  },
+  {
+    "sku": "AC-109",
+    "name": "Whiteboard 180x90 White",
+    "family": "Whiteboard",
+    "category": "Accessories",
+    "color": "White",
+    "material": "aluminum frame",
+    "size": "180x90",
+    "unit": "pc",
+    "price": 4900,
+    "aliases": [
+      "white board",
+      "writing board"
+    ],
+    "search_text": "whiteboard 180x90 white accessories white aluminum frame 180x90 white board writing board"
+  },
+  {
+    "sku": "AC-110",
+    "name": "Mobile Whiteboard Stand 120x90 White",
+    "family": "Mobile Whiteboard Stand",
+    "category": "Accessories",
+    "color": "White",
+    "material": "steel frame",
+    "size": "120x90",
+    "unit": "pc",
+    "price": 5800,
+    "aliases": [
+      "whiteboard with wheels",
+      "rolling whiteboard"
+    ],
+    "search_text": "mobile whiteboard stand 120x90 white accessories white steel frame 120x90 whiteboard with wheels rolling whiteboard"
+  },
+  {
+    "sku": "AC-111",
+    "name": "Cork Board 90x120 Natural",
+    "family": "Cork Board",
+    "category": "Accessories",
+    "color": "Natural",
+    "material": "cork and wood frame",
+    "size": "90x120",
+    "unit": "pc",
+    "price": 1500,
+    "aliases": [
+      "bulletin board",
+      "pin board",
+      "tack board"
+    ],
+    "search_text": "cork board 90x120 natural accessories natural cork and wood frame 90x120 bulletin board pin board tack board"
+  },
+  {
+    "sku": "AC-112",
+    "name": "Chair Mat PVC Clear",
+    "family": "Chair Mat PVC",
+    "category": "Accessories",
+    "color": "Clear",
+    "material": "PVC",
+    "size": null,
+    "unit": "pc",
+    "price": 1400,
+    "aliases": [
+      "floor mat",
+      "carpet protector",
+      "chair floor protector"
+    ],
+    "search_text": "chair mat pvc clear accessories clear pvc floor mat carpet protector chair floor protector"
+  },
+  {
+    "sku": "AC-113",
+    "name": "Office Partition Panel Gray",
+    "family": "Office Partition Panel",
+    "category": "Accessories",
+    "color": "Gray",
+    "material": "fabric and aluminum",
+    "size": null,
+    "unit": "pc",
+    "price": 4100,
+    "aliases": [
+      "divider",
+      "cubicle panel",
+      "desk divider"
+    ],
+    "search_text": "office partition panel gray accessories gray fabric and aluminum divider cubicle panel desk divider"
+  },
+  {
+    "sku": "AC-114",
+    "name": "Office Partition Panel Blue",
+    "family": "Office Partition Panel",
+    "category": "Accessories",
+    "color": "Blue",
+    "material": "fabric and aluminum",
+    "size": null,
+    "unit": "pc",
+    "price": 4100,
+    "aliases": [
+      "divider",
+      "cubicle panel",
+      "desk divider"
+    ],
+    "search_text": "office partition panel blue accessories blue fabric and aluminum divider cubicle panel desk divider"
+  }
+]

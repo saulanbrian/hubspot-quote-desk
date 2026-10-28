@@ -1,35 +1,205 @@
+import json
+
 from fastapi import FastAPI
 from pydantic import BaseModel
+from rapidfuzz import fuzz, process, utils
 
 app = FastAPI()
+
+RUN_ID = "q-0001"
+NEAR_TIE_DELTA = 3
+WEAK_MATCH_MIN = 70
+
+
+class Line(BaseModel):
+    request: str
+    qty: int | None = None
+    unit: str | None = None
 
 
 class QuoteRequest(BaseModel):
     request_id: str
-    text: str
-    attachment_text: str | None = None
-    sender_email: str
+    delivery_city: str | None = None
+    lines: list[Line] = []
+
+
+def load_data():
+    catalog = json.load(open("data/catalog.json"))
+    rules = json.load(open("data/price_rules.json"))
+    return catalog, rules
+
+
+def find_matches(request, catalog, texts):
+    results = process.extract(
+        request,
+        texts,
+        scorer=fuzz.token_set_ratio,
+        processor=utils.default_process,
+        limit=len(catalog),
+    )
+    top = results[0][1]
+    ties = [r for r in results if r[1] >= top - NEAR_TIE_DELTA]
+    return results, ties
+
+
+def candidates_from(results, catalog):
+    return [
+        {"sku": catalog[i]["sku"], "name": catalog[i]["name"], "score": round(s)}
+        for _, s, i in results
+    ]
+
+
+def volume_discount(qty, rules):
+    percent = 0
+    for rule in rules["volume_discounts"]:
+        if qty >= rule["min_qty"]:
+            percent = rule["percent"]
+    return percent
+
+
+def shipping_for(city, subtotal, rules):
+    shipping = rules["shipping"]
+    if not city or not city.strip():
+        return None, 0, "missing delivery city"
+    key = city.strip().lower().split(",")[0].strip()
+    zones = shipping["city_to_zone"]
+    zone = zones.get(key) or zones.get(key.removesuffix(" city"))
+    if zone is None:
+        return None, 0, f"{city.strip()}: unknown shipping zone"
+    fee = shipping["zone_fees"][zone]
+    if subtotal >= shipping["free_shipping_over"]:
+        fee = 0
+    return zone, fee, None
+
+
+def build_summary(lines, shipping):
+    parts = []
+    for line in lines:
+        if line["match_sku"] is None:
+            parts.append(f"{line['request'].capitalize()} need review.")
+            continue
+        part = f"{line['qty']} x {line['match_name']} at {line['unit_price']:,}"
+        if line["discount_percent"]:
+            part += f" ({line['discount_percent']}% off)"
+        part += f" = {line['line_total']:,}."
+        parts.append(part)
+    zone, fee = shipping["zone"], shipping["fee"]
+    if zone and fee > 0:
+        parts.append(f"Shipping to {zone} {fee:,}.")
+    elif zone:
+        parts.append(f"Free shipping to {zone}.")
+    return " ".join(parts)
 
 
 @app.post("/quote-drafts")
 def quote_drafts(req: QuoteRequest):
+    catalog, rules = load_data()
+
+    if not req.lines:
+        zone, _, _ = shipping_for(req.delivery_city, 0, rules)
+        return {
+            "run_id": RUN_ID,
+            "status": "done",
+            "lines": [],
+            "shipping": {"zone": zone, "fee": 0},
+            "subtotal": 0,
+            "total": 0,
+            "needs_review": True,
+            "review_reasons": ["no products identified"],
+            "summary": "No products identified.",
+        }
+
+    texts = [p["search_text"] for p in catalog]
+
+    result_lines = []
+    review_reasons = []
+    subtotal = 0
+
+    for line in req.lines:
+        flags = []
+        qty = line.qty
+        if qty is None:
+            qty = 1
+            flags.append("missing quantity assumed 1")
+
+        results, ties = find_matches(line.request, catalog, texts)
+        score = round(results[0][1])
+
+        if score < WEAK_MATCH_MIN:
+            flags.append(f"weak match (best score {score})")
+            result_lines.append(
+                {
+                    "request": line.request,
+                    "qty": qty,
+                    "match_sku": None,
+                    "match_name": None,
+                    "match_score": score,
+                    "unit_price": None,
+                    "line_total": None,
+                    "flags": flags,
+                    "candidates": candidates_from(results[:5], catalog),
+                }
+            )
+        elif len(ties) == 1:
+            product = catalog[ties[0][2]]
+            percent = volume_discount(qty, rules)
+            unit_price = product["price"]
+            line_total = round(unit_price * qty * (1 - percent / 100))
+            subtotal += line_total
+            result_lines.append(
+                {
+                    "request": line.request,
+                    "qty": qty,
+                    "match_sku": product["sku"],
+                    "match_name": product["name"],
+                    "match_score": score,
+                    "unit_price": unit_price,
+                    "discount_percent": percent,
+                    "line_total": line_total,
+                    "flags": flags,
+                }
+            )
+        else:
+            flags.append(f"ambiguous: {len(ties)} close matches")
+            result_lines.append(
+                {
+                    "request": line.request,
+                    "qty": qty,
+                    "match_sku": None,
+                    "match_name": None,
+                    "match_score": score,
+                    "unit_price": None,
+                    "line_total": None,
+                    "flags": flags,
+                    "candidates": candidates_from(ties, catalog),
+                }
+            )
+
+        for flag in flags:
+            if flag.startswith("ambiguous"):
+                review_reasons.append(f"{line.request}: ambiguous match")
+            elif flag.startswith("weak"):
+                review_reasons.append(f"{line.request}: weak match")
+            else:
+                review_reasons.append(f"{line.request}: {flag}")
+
+    zone, fee, shipping_reason = shipping_for(req.delivery_city, subtotal, rules)
+    if shipping_reason:
+        review_reasons.append(shipping_reason)
+
+    if subtotal < rules["minimum_order_value"]:
+        review_reasons.append("subtotal below minimum order value")
+
+    shipping = {"zone": zone, "fee": fee}
+
     return {
-        "run_id": "stub-001",
+        "run_id": RUN_ID,
         "status": "done",
-        "lines": [
-            {
-                "request": "mesh office chairs",
-                "qty": 20,
-                "match_sku": "SKU-114",
-                "match_name": "ErgoMesh Chair Black",
-                "match_score": 0.91,
-                "unit_price": 3200,
-                "line_total": 57600,
-                "flags": [],
-            }
-        ],
-        "summary": "Office chairs are needed and a match is found: SKU-114 with enough quantity to satisfy order",
-        "total": 57600,
-        "needs_review": False,
-        "review_reasons": [],
+        "lines": result_lines,
+        "shipping": shipping,
+        "subtotal": subtotal,
+        "total": subtotal + fee,
+        "needs_review": bool(review_reasons),
+        "review_reasons": review_reasons,
+        "summary": build_summary(result_lines, shipping),
     }
