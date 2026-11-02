@@ -72,23 +72,46 @@ def shipping_for(city, subtotal, rules):
     return zone, fee, None
 
 
-def build_summary(lines, shipping):
-    parts = []
+def build_summary(lines, shipping, review_reasons):
+    items = []
     for line in lines:
         if line["match_sku"] is None:
-            parts.append(f"{line['request'].capitalize()} need review.")
+            items.append(f"  - {line['request']} — needs review")
             continue
-        part = f"{line['qty']} x {line['match_name']} at {line['unit_price']:,}"
-        if line["discount_percent"]:
-            part += f" ({line['discount_percent']}% off)"
-        part += f" = {line['line_total']:,}."
-        parts.append(part)
+        price = f"{line['unit_price']:,}"
+        if line.get("discount_percent"):
+            price += f" ({line['discount_percent']}% off)"
+        items.append(
+            f"  - {line['qty']} x {line['match_name']} @ {price} = {line['line_total']:,}"
+        )
+
+    subtotal = sum(l["line_total"] for l in lines if l["line_total"] is not None)
     zone, fee = shipping["zone"], shipping["fee"]
-    if zone and fee > 0:
-        parts.append(f"Shipping to {zone} {fee:,}.")
+    if fee > 0:
+        shipping_line = f"Shipping ({zone}): {fee:,}"
     elif zone:
-        parts.append(f"Free shipping to {zone}.")
-    return " ".join(parts)
+        shipping_line = f"Shipping ({zone}): Free"
+    else:
+        shipping_line = "Shipping: unavailable"
+
+    items_block = "\n".join(["Items:"] + items) if items else "Items: none"
+    top = "\n\n".join(
+        [
+            items_block,
+            "\n".join(
+                [
+                    shipping_line,
+                    f"Subtotal: {subtotal:,}",
+                    f"Total: {subtotal + fee:,}",
+                ]
+            ),
+        ]
+    )
+    if review_reasons:
+        return top + "\n\n" + "\n".join(
+            ["Needs review:"] + [f"  - {r}" for r in review_reasons]
+        )
+    return top
 
 
 @app.post("/quote-drafts")
@@ -97,16 +120,15 @@ def quote_drafts(req: QuoteRequest):
 
     if not req.lines:
         zone, _, _ = shipping_for(req.delivery_city, 0, rules)
+        shipping = {"zone": zone, "fee": 0}
         return {
             "run_id": RUN_ID,
             "status": "done",
             "lines": [],
-            "shipping": {"zone": zone, "fee": 0},
+            "shipping": shipping,
             "subtotal": 0,
             "total": 0,
-            "needs_review": True,
-            "review_reasons": ["no products identified"],
-            "summary": "No products identified.",
+            "summary": build_summary([], shipping, ["no products identified"]),
         }
 
     texts = [p["search_text"] for p in catalog]
@@ -199,7 +221,5 @@ def quote_drafts(req: QuoteRequest):
         "shipping": shipping,
         "subtotal": subtotal,
         "total": subtotal + fee,
-        "needs_review": bool(review_reasons),
-        "review_reasons": review_reasons,
-        "summary": build_summary(result_lines, shipping),
+        "summary": build_summary(result_lines, shipping, review_reasons),
     }

@@ -32,7 +32,7 @@ def test_catalog_lines():
             assert line["match_sku"] is None, case["id"]
             candidates = {c["sku"] for c in line["candidates"]}
             assert set(case["expected_skus"]) <= candidates, case["id"]
-            assert data["needs_review"] is True, case["id"]
+            assert "Needs review:" in data["summary"], case["id"]
         else:
             assert not flagged, case["id"]
             assert line["match_sku"] == case["expected_skus"][0], case["id"]
@@ -81,11 +81,17 @@ def test_ideal_example():
     assert data["shipping"] == {"zone": "Visayas", "fee": 2800}
     assert data["subtotal"] == 57600
     assert data["total"] == 60400
-    assert data["needs_review"] is True
-    assert data["review_reasons"] == ["standing desks: ambiguous match"]
     assert data["summary"] == (
-        "20 x ErgoMesh Chair Black at 3,200 (10% off) = 57,600. "
-        "Standing desks need review. Shipping to Visayas 2,800."
+        "Items:\n"
+        "  - 20 x ErgoMesh Chair Black @ 3,200 (10% off) = 57,600\n"
+        "  - standing desks — needs review\n"
+        "\n"
+        "Shipping (Visayas): 2,800\n"
+        "Subtotal: 57,600\n"
+        "Total: 60,400\n"
+        "\n"
+        "Needs review:\n"
+        "  - standing desks: ambiguous match"
     )
 
 
@@ -95,16 +101,24 @@ def test_empty_lines():
     assert data["shipping"] == {"zone": None, "fee": 0}
     assert data["subtotal"] == 0
     assert data["total"] == 0
-    assert data["needs_review"] is True
-    assert data["review_reasons"] == ["no products identified"]
-    assert data["summary"] == "No products identified."
+    assert data["summary"] == (
+        "Items: none\n"
+        "\n"
+        "Shipping: unavailable\n"
+        "Subtotal: 0\n"
+        "Total: 0\n"
+        "\n"
+        "Needs review:\n"
+        "  - no products identified"
+    )
 
 
 def test_empty_lines_with_city():
     data = post_quote([], delivery_city="Cebu")
     assert data["shipping"] == {"zone": "Visayas", "fee": 0}
     assert data["total"] == 0
-    assert data["review_reasons"] == ["no products identified"]
+    assert "Shipping (Visayas): Free" in data["summary"]
+    assert "no products identified" in data["summary"]
 
 
 def test_lines_field_omitted():
@@ -113,8 +127,7 @@ def test_lines_field_omitted():
     data = response.json()
     assert data["lines"] == []
     assert data["total"] == 0
-    assert data["needs_review"] is True
-    assert data["review_reasons"] == ["no products identified"]
+    assert "no products identified" in data["summary"]
 
 
 def test_weak_match():
@@ -127,8 +140,8 @@ def test_weak_match():
     assert line["flags"] == ["weak match (best score 30)"]
     assert len(line["candidates"]) == 5
     assert all(c["score"] < 70 for c in line["candidates"])
-    assert data["needs_review"] is True
-    assert "air purifier: weak match" in data["review_reasons"]
+    assert "Needs review:" in data["summary"]
+    assert "air purifier: weak match" in data["summary"]
 
 
 def test_missing_qty_assumed():
@@ -137,27 +150,25 @@ def test_missing_qty_assumed():
     assert line["qty"] == 1
     assert line["match_sku"] == "CH-101"
     assert line["flags"] == ["missing quantity assumed 1"]
-    assert data["needs_review"] is True
-    assert "black mesh office chairs: missing quantity assumed 1" in data["review_reasons"]
+    assert "black mesh office chairs: missing quantity assumed 1" in data["summary"]
 
 
 def test_unknown_city():
     data = post_quote([("black mesh office chairs", 1)], delivery_city="Atlantis")
     assert data["shipping"] == {"zone": None, "fee": 0}
-    assert "Atlantis: unknown shipping zone" in data["review_reasons"]
+    assert "Atlantis: unknown shipping zone" in data["summary"]
 
 
 def test_missing_city():
     data = post_quote([("black mesh office chairs", 1)])
     assert data["shipping"] == {"zone": None, "fee": 0}
-    assert "missing delivery city" in data["review_reasons"]
+    assert "missing delivery city" in data["summary"]
 
 
 def test_below_minimum_order():
     data = post_quote([("footrest black", 1)])
     assert data["subtotal"] == 950
-    assert "subtotal below minimum order value" in data["review_reasons"]
-    assert data["needs_review"] is True
+    assert "subtotal below minimum order value" in data["summary"]
 
 
 def test_free_shipping():
@@ -168,5 +179,5 @@ def test_free_shipping():
     assert line["line_total"] == round(28800 * 50 * 0.85)
     assert data["shipping"] == {"zone": "Visayas", "fee": 0}
     assert data["total"] == data["subtotal"]
-    assert data["needs_review"] is False
-    assert "Free shipping to Visayas." in data["summary"]
+    assert "Needs review:" not in data["summary"]
+    assert "Shipping (Visayas): Free" in data["summary"]

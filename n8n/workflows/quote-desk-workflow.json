@@ -3,32 +3,6 @@
   "nodes": [
     {
       "parameters": {
-        "pollTimes": {
-          "item": [
-            {
-              "mode": "everyMinute"
-            }
-          ]
-        },
-        "filters": {}
-      },
-      "type": "n8n-nodes-base.gmailTrigger",
-      "typeVersion": 1.3,
-      "position": [
-        -176,
-        416
-      ],
-      "id": "cda5993a-6ffb-4619-8aeb-fee2ac28fad3",
-      "name": "Gmail Trigger",
-      "credentials": {
-        "gmailOAuth2": {
-          "id": "hQr9bxcTA928IA0R",
-          "name": "Gmail account"
-        }
-      }
-    },
-    {
-      "parameters": {
         "method": "POST",
         "url": "http://127.0.0.1:8000/quote-drafts",
         "sendBody": true,
@@ -39,8 +13,8 @@
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.4,
       "position": [
-        -160,
-        704
+        1104,
+        416
       ],
       "id": "06780ef5-8dcb-42ab-bea9-ab05928d95d1",
       "name": "HTTP Request",
@@ -57,8 +31,8 @@
       "type": "n8n-nodes-base.gmail",
       "typeVersion": 2.2,
       "position": [
-        320,
-        -448
+        272,
+        -2048
       ],
       "id": "c7e77e55-b8a1-4f2b-9fe9-1a1cf90c102a",
       "name": "Send a message",
@@ -80,8 +54,8 @@
       "type": "n8n-nodes-base.webhook",
       "typeVersion": 2.1,
       "position": [
-        544,
-        -432
+        496,
+        -2032
       ],
       "id": "b4f5d5b7-e9ff-4d5a-8efe-25c09f41defc",
       "name": "Webhook",
@@ -102,8 +76,8 @@
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.4,
       "position": [
-        48,
-        -448
+        0,
+        -2048
       ],
       "id": "28503545-c8c9-456a-92e7-941eff90aa8f",
       "name": "Create HubSpot Task",
@@ -130,8 +104,8 @@
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "position": [
-        48,
-        -240
+        0,
+        -1840
       ],
       "id": "0fede078-85cc-4a6e-aea9-843b7a2cde51",
       "name": "Extract File Type",
@@ -170,8 +144,8 @@
       "type": "n8n-nodes-base.switch",
       "typeVersion": 3.4,
       "position": [
-        240,
-        -240
+        192,
+        -1840
       ],
       "id": "df693661-ca14-4082-93c6-38cfc64f6d96",
       "name": "If File Type == PDF",
@@ -186,8 +160,8 @@
       "type": "n8n-nodes-base.extractFromFile",
       "typeVersion": 1.1,
       "position": [
-        416,
-        -240
+        368,
+        -1840
       ],
       "id": "938163d2-390a-4608-9867-c611fcf20418",
       "name": "Extract From PDF",
@@ -200,7 +174,7 @@
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "position": [
-        288,
+        704,
         416
       ],
       "id": "061d9c1d-7403-4962-a1b6-b52a0eaeed3e",
@@ -240,7 +214,7 @@
       "type": "n8n-nodes-base.switch",
       "typeVersion": 3.4,
       "position": [
-        464,
+        880,
         416
       ],
       "id": "568f3d14-1b40-4309-9792-c3d71f486529",
@@ -257,7 +231,7 @@
         "messages": {
           "values": [
             {
-              "content": "={{ $json.snippet }}"
+              "content": "={{ $json.mail }}"
             }
           ]
         },
@@ -269,7 +243,7 @@
       "type": "@n8n/n8n-nodes-langchain.ollama",
       "typeVersion": 1,
       "position": [
-        0,
+        416,
         416
       ],
       "id": "9ae8866a-9f40-4993-805b-e1274c098c72",
@@ -283,130 +257,12 @@
     },
     {
       "parameters": {
-        "rules": {
-          "values": [
-            {
-              "conditions": {
-                "options": {
-                  "caseSensitive": true,
-                  "leftValue": "",
-                  "typeValidation": "strict",
-                  "version": 3
-                },
-                "conditions": [
-                  {
-                    "leftValue": "={{ $json.needs_review }}",
-                    "rightValue": false,
-                    "operator": {
-                      "type": "boolean",
-                      "operation": "true",
-                      "singleValue": true
-                    },
-                    "id": "ba6e391e-9402-4046-92bc-679a44738fb8"
-                  }
-                ],
-                "combinator": "and"
-              }
-            }
-          ]
-        },
-        "options": {}
-      },
-      "type": "n8n-nodes-base.switch",
-      "typeVersion": 3.4,
-      "position": [
-        48,
-        768
-      ],
-      "id": "1a175e19-9071-4f7d-a76a-441991c889f4",
-      "name": "Needs Review"
-    },
-    {
-      "parameters": {
-        "rules": {
-          "values": [
-            {
-              "conditions": {
-                "options": {
-                  "caseSensitive": true,
-                  "leftValue": "",
-                  "typeValidation": "strict",
-                  "version": 3
-                },
-                "conditions": [
-                  {
-                    "leftValue": "={{ $json.needs_review }}",
-                    "rightValue": false,
-                    "operator": {
-                      "type": "boolean",
-                      "operation": "equals"
-                    },
-                    "id": "b9b4de1a-5ebe-402c-ae47-a775342e9bdf"
-                  }
-                ],
-                "combinator": "and"
-              }
-            }
-          ]
-        },
-        "options": {}
-      },
-      "type": "n8n-nodes-base.switch",
-      "typeVersion": 3.4,
-      "position": [
-        48,
-        624
-      ],
-      "id": "1bf52e74-c6b7-431e-a7c3-1365e6954474",
-      "name": "Draft Ready"
-    },
-    {
-      "parameters": {
-        "jsCode": "const finalDescription = $input.first().json.description ?? $input.first().json.description\n\nreturn { finalDescription }"
-      },
-      "type": "n8n-nodes-base.code",
-      "typeVersion": 2,
-      "position": [
-        464,
-        768
-      ],
-      "id": "3d8e4924-c911-43fa-b40a-73cab771c8fd",
-      "name": "Finalize Description"
-    },
-    {
-      "parameters": {
-        "jsCode": "const pipelineSummary = $input.first().json.summary\n\nreturn { description: pipelineSummary }"
-      },
-      "type": "n8n-nodes-base.code",
-      "typeVersion": 2,
-      "position": [
-        224,
-        624
-      ],
-      "id": "2004a553-6a05-485c-aef8-c401208ec3ef",
-      "name": "Draft Description"
-    },
-    {
-      "parameters": {
-        "jsCode": "const pipelineSummary = $input.first().json.summary\n\n\nfunction getReasons (){\n  let reasons = ''\n  $input.first().json.review_reasons.forEach(\n    reason => {\n      reasons += `- ${reason}\\n`\n    }\n  )\n  return reasons\n}\n\nfunction getFlags(){\n  const flaggedItems = $input.first().json.lines.filter(item => item.flags.length >= 1)\n  let flags = ``\n  flaggedItems.forEach(item => {\n    flags += `- ${item.request}:${item.flags[0]}`\n  })\n  return flags\n}\n\nconst description = ` \n  ${ $('Normalize JSON').first().json.deal_summary } \n\n  ${pipelineSummary} \n\n  Review reasons: \n  ${getReasons()}\n\n  Flags:\n  ${getFlags()}\n`\n\nreturn { description }"
-      },
-      "type": "n8n-nodes-base.code",
-      "typeVersion": 2,
-      "position": [
-        224,
-        768
-      ],
-      "id": "7bf21643-3d7b-414b-b5bb-058997d3fe7d",
-      "name": "Review Description"
-    },
-    {
-      "parameters": {
         "authentication": "appToken",
         "resource": "deal",
         "stage": "appointmentscheduled",
         "additionalFields": {
           "amount": "={{ $('HTTP Request').item.json.total }}",
-          "description": "={{ $('Finalize Description').item.json.finalDescription }}",
+          "description": "={{ $('Normalize JSON').item.json.deal_summary }}\n\n{{ $('HTTP Request').item.json.summary }}",
           "dealName": "={{ $('Normalize JSON').item.json.deal_title }}",
           "dealOwner": {
             "__rl": true,
@@ -419,8 +275,8 @@
       "type": "n8n-nodes-base.hubspot",
       "typeVersion": 2.2,
       "position": [
-        48,
-        976
+        1552,
+        416
       ],
       "id": "36ed9dd3-2d1d-4acb-9003-270b6476e665",
       "name": "Create a deal",
@@ -434,15 +290,15 @@
     {
       "parameters": {
         "authentication": "appToken",
-        "email": "={{ $('Gmail Trigger').item.json.From.extractEmail() }}",
+        "email": "={{ $('Gmail Trigger').item.json.from.value[0].address }}",
         "additionalFields": {},
         "options": {}
       },
       "type": "n8n-nodes-base.hubspot",
       "typeVersion": 2.2,
       "position": [
-        -160,
-        976
+        1344,
+        416
       ],
       "id": "e2bbc7e5-a4ec-4bcc-a6f0-1cec907d1ab4",
       "name": "Create or update a contact",
@@ -452,31 +308,222 @@
           "name": "HubSpot account"
         }
       }
+    },
+    {
+      "parameters": {
+        "operation": "pdf",
+        "binaryPropertyName": "={{ $json.binary.attachment_0 }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.extractFromFile",
+      "typeVersion": 1.1,
+      "position": [
+        -32,
+        272
+      ],
+      "id": "c2d9ed7d-3e4d-4f55-94c7-89a7ef50821b",
+      "name": "Extract from File"
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "leftValue": "={{ $json.binary.attachment_0.mimeType.split(\"/\").includes(\"pdf\") }}",
+                    "rightValue": "pdf",
+                    "operator": {
+                      "type": "boolean",
+                      "operation": "true",
+                      "singleValue": true
+                    },
+                    "id": "27a89732-a92e-4b29-9d7e-6d020d44cc07"
+                  }
+                ],
+                "combinator": "and"
+              }
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.4,
+      "position": [
+        -208,
+        272
+      ],
+      "id": "0bee8cfd-7fe6-4d79-9167-e1d289f548c9",
+      "name": "isPDF"
+    },
+    {
+      "parameters": {
+        "jsCode": "const binary = $input.first().binary\n\n\nreturn {\n  binary\n}\n\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -656,
+        400
+      ],
+      "id": "e4d7b67d-56a9-49f9-beff-1d9235859a9c",
+      "name": "Get Attachment"
+    },
+    {
+      "parameters": {
+        "jsCode": "let mail = $('Gmail Trigger').first().json.text\n\nconst extractedText = $input.first().json.text\nif(!!extractedText){\n  mail += `\n    ===Attachment=Data===\n    ${extractedText}\n  `\n}\n\nreturn { mail }"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        224,
+        416
+      ],
+      "id": "f969a3fd-fd9b-41ed-9fd5-13ef18cab4d2",
+      "name": "Construct user mail"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "aaeeb6d6-a194-494e-bb66-00887fb6a959",
+              "leftValue": "={{ $json.binary.attachment_0 }}",
+              "rightValue": "",
+              "operator": {
+                "type": "object",
+                "operation": "exists",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.3,
+      "position": [
+        -464,
+        400
+      ],
+      "id": "2cede8eb-76c7-4305-a1d6-e8039645f0e5",
+      "name": "Has attachment"
+    },
+    {
+      "parameters": {
+        "pollTimes": {
+          "item": [
+            {
+              "mode": "everyMinute"
+            }
+          ]
+        },
+        "simple": false,
+        "filters": {
+          "includeSpamTrash": true,
+          "includeDrafts": true
+        },
+        "options": {
+          "downloadAttachments": true
+        }
+      },
+      "type": "n8n-nodes-base.gmailTrigger",
+      "typeVersion": 1.3,
+      "position": [
+        -848,
+        400
+      ],
+      "id": "cda5993a-6ffb-4619-8aeb-fee2ac28fad3",
+      "name": "Gmail Trigger",
+      "notesInFlow": false,
+      "alwaysOutputData": false,
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "12wGdDJkMUP9bC0D",
+          "name": "Gmail account 2"
+        }
+      }
     }
   ],
-  "pinData": {},
+  "pinData": {
+    "Normalize JSON": [
+      {
+        "json": {
+          "is_lead": true,
+          "lead_reason": "The email is a request for quotation with product list, quantities, and delivery details.",
+          "deal_title": "Northstar Digital Solutions Inc. - Office Furniture RFQ",
+          "deal_summary": "Northstar Digital Solutions Inc. requests a quotation for 20 ergonomic office chairs, 10 office desks, 6 mobile filing cabinets, 1 meeting room table, 12 stackable visitor chairs, and 3 magnetic whiteboards, to be delivered to their Quezon City office within 4–6 weeks. They ask for unit prices, delivery charges, warranty, and payment terms, and they would like a response as soon as possible.",
+          "customer": {
+            "name": "Maya Santos",
+            "company": "Northstar Digital Solutions Inc.",
+            "phone": null
+          },
+          "delivery_city": "Quezon City",
+          "requested_date": null,
+          "lines": [
+            {
+              "request": "Ergonomic office chair, adjustable height, lumbar support, black mesh back",
+              "qty": 20,
+              "unit": "pcs"
+            },
+            {
+              "request": "Office desk, 140 cm × 70 cm, laminate top, metal frame, walnut finish",
+              "qty": 10,
+              "unit": "pcs"
+            },
+            {
+              "request": "Mobile 3-drawer filing cabinet, lockable, light gray",
+              "qty": 6,
+              "unit": "pcs"
+            },
+            {
+              "request": "Meeting room table, 240 cm × 120 cm, seats 8–10 people",
+              "qty": 1,
+              "unit": "pc"
+            },
+            {
+              "request": "Stackable visitor chair, upholstered seat, black frame",
+              "qty": 12,
+              "unit": "pcs"
+            },
+            {
+              "request": "Magnetic whiteboard, 120 cm × 90 cm, wall-mounted",
+              "qty": 3,
+              "unit": "pcs"
+            }
+          ],
+          "missing_info": [
+            "phone number"
+          ],
+          "notes": "The email mentions a reply needed by Sunday, but the exact date is unclear. Delivery is requested within 4–6 weeks to the Quezon City address."
+        },
+        "pairedItem": {
+          "item": 0
+        }
+      }
+    ]
+  },
   "connections": {
-    "Gmail Trigger": {
-      "main": [
-        [
-          {
-            "node": "Analyze Data",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
     "HTTP Request": {
       "main": [
         [
           {
-            "node": "Draft Ready",
-            "type": "main",
-            "index": 0
-          },
-          {
-            "node": "Needs Review",
+            "node": "Create or update a contact",
             "type": "main",
             "index": 0
           }
@@ -548,66 +595,84 @@
         ]
       ]
     },
-    "Draft Ready": {
-      "main": [
-        [
-          {
-            "node": "Draft Description",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "Needs Review": {
-      "main": [
-        [
-          {
-            "node": "Review Description",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "Finalize Description": {
-      "main": [
-        [
-          {
-            "node": "Create or update a contact",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "Draft Description": {
-      "main": [
-        [
-          {
-            "node": "Finalize Description",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "Review Description": {
-      "main": [
-        [
-          {
-            "node": "Finalize Description",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
     "Create or update a contact": {
       "main": [
         [
           {
             "node": "Create a deal",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "isPDF": {
+      "main": [
+        [
+          {
+            "node": "Extract from File",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get Attachment": {
+      "main": [
+        [
+          {
+            "node": "Has attachment",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extract from File": {
+      "main": [
+        [
+          {
+            "node": "Construct user mail",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Construct user mail": {
+      "main": [
+        [
+          {
+            "node": "Analyze Data",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Has attachment": {
+      "main": [
+        [
+          {
+            "node": "isPDF",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Construct user mail",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gmail Trigger": {
+      "main": [
+        [
+          {
+            "node": "Get Attachment",
             "type": "main",
             "index": 0
           }
@@ -621,7 +686,7 @@
     "binaryMode": "separate",
     "availableInMCP": false
   },
-  "versionId": "f2d349bd-74e6-4afb-8599-74a13c939bc6",
+  "versionId": "8980a0f1-3c3f-4d9d-9b70-19bd138211fe",
   "meta": {
     "templateCredsSetupCompleted": true,
     "instanceId": "133d8e0c2418c21ec1074f9b8b34787754e5d2dd2128ce8d24845816a5bea213"
