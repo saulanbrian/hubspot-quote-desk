@@ -2,3 +2,5 @@
 .venv
 .agents
 skills-lock.json
+db.sqlite3*
+__pycache__/

@@ -1,10 +1,11 @@
 import json
 
-from fastapi.testclient import TestClient
+import pytest
+from rest_framework.test import APIClient
 
-from main import app
+pytestmark = pytest.mark.django_db
 
-client = TestClient(app)
+client = APIClient()
 FLAG_ANYWAY = {"T02", "T03", "T14"}
 
 
@@ -15,7 +16,7 @@ def post_quote(lines, delivery_city=None):
     }
     if delivery_city:
         body["delivery_city"] = delivery_city
-    response = client.post("/quote-drafts", json=body)
+    response = client.post("/quote-drafts", data=body, format="json")
     assert response.status_code == 200
     return response.json()
 
@@ -122,7 +123,7 @@ def test_empty_lines_with_city():
 
 
 def test_lines_field_omitted():
-    response = client.post("/quote-drafts", json={"request_id": "x"})
+    response = client.post("/quote-drafts", data={"request_id": "x"}, format="json")
     assert response.status_code == 200
     data = response.json()
     assert data["lines"] == []

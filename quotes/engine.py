@@ -1,32 +1,44 @@
-import json
+"""Quote engine: fuzzy matching, pricing, shipping, and summary building.
 
-from fastapi import FastAPI
-from pydantic import BaseModel
+Ported from the original FastAPI main.py unchanged, except load_data() which
+now reads the product catalog from SQLite instead of data/catalog.json.
+Price rules still come from data/price_rules.json.
+"""
+
+import json
+from pathlib import Path
+
 from rapidfuzz import fuzz, process, utils
 
-app = FastAPI()
+from catalog.models import Product
 
 RUN_ID = "q-0001"
 NEAR_TIE_DELTA = 3
 WEAK_MATCH_MIN = 70
 
-
-class Line(BaseModel):
-    request: str
-    qty: int | None = None
-    unit: str | None = None
+DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 
 
-class QuoteRequest(BaseModel):
-    request_id: str
-    delivery_city: str | None = None
-    lines: list[Line] = []
+def load_rules():
+    return json.loads((DATA_DIR / "price_rules.json").read_text())
 
 
-def load_data():
-    catalog = json.load(open("data/catalog.json"))
-    rules = json.load(open("data/price_rules.json"))
-    return catalog, rules
+def load_catalog():
+    return [
+        {
+            "sku": p.sku,
+            "name": p.name,
+            "family": p.family,
+            "category": p.category,
+            "color": p.color,
+            "material": p.material,
+            "size": p.size,
+            "unit": p.unit,
+            "price": p.price,
+            "search_text": p.search_text,
+        }
+        for p in Product.objects.prefetch_related("aliases")
+    ]
 
 
 def find_matches(request, catalog, texts):
@@ -114,12 +126,16 @@ def build_summary(lines, shipping, review_reasons):
     return top
 
 
-@app.post("/quote-drafts")
-def quote_drafts(req: QuoteRequest):
-    catalog, rules = load_data()
+def draft_quote(*, request_id, delivery_city, lines):
+    """Build a quote draft.
 
-    if not req.lines:
-        zone, _, _ = shipping_for(req.delivery_city, 0, rules)
+    lines: list of dicts with keys request (str), qty (int | None), unit (str | None)
+    """
+    rules = load_rules()
+    catalog = load_catalog()
+
+    if not lines:
+        zone, _, _ = shipping_for(delivery_city, 0, rules)
         shipping = {"zone": zone, "fee": 0}
         return {
             "run_id": RUN_ID,
@@ -137,21 +153,22 @@ def quote_drafts(req: QuoteRequest):
     review_reasons = []
     subtotal = 0
 
-    for line in req.lines:
+    for line in lines:
         flags = []
-        qty = line.qty
+        request_text = line["request"]
+        qty = line.get("qty")
         if qty is None:
             qty = 1
             flags.append("missing quantity assumed 1")
 
-        results, ties = find_matches(line.request, catalog, texts)
+        results, ties = find_matches(request_text, catalog, texts)
         score = round(results[0][1])
 
         if score < WEAK_MATCH_MIN:
             flags.append(f"weak match (best score {score})")
             result_lines.append(
                 {
-                    "request": line.request,
+                    "request": request_text,
                     "qty": qty,
                     "match_sku": None,
                     "match_name": None,
@@ -170,7 +187,7 @@ def quote_drafts(req: QuoteRequest):
             subtotal += line_total
             result_lines.append(
                 {
-                    "request": line.request,
+                    "request": request_text,
                     "qty": qty,
                     "match_sku": product["sku"],
                     "match_name": product["name"],
@@ -185,7 +202,7 @@ def quote_drafts(req: QuoteRequest):
             flags.append(f"ambiguous: {len(ties)} close matches")
             result_lines.append(
                 {
-                    "request": line.request,
+                    "request": request_text,
                     "qty": qty,
                     "match_sku": None,
                     "match_name": None,
@@ -199,13 +216,13 @@ def quote_drafts(req: QuoteRequest):
 
         for flag in flags:
             if flag.startswith("ambiguous"):
-                review_reasons.append(f"{line.request}: ambiguous match")
+                review_reasons.append(f"{request_text}: ambiguous match")
             elif flag.startswith("weak"):
-                review_reasons.append(f"{line.request}: weak match")
+                review_reasons.append(f"{request_text}: weak match")
             else:
-                review_reasons.append(f"{line.request}: {flag}")
+                review_reasons.append(f"{request_text}: {flag}")
 
-    zone, fee, shipping_reason = shipping_for(req.delivery_city, subtotal, rules)
+    zone, fee, shipping_reason = shipping_for(delivery_city, subtotal, rules)
     if shipping_reason:
         review_reasons.append(shipping_reason)
 
